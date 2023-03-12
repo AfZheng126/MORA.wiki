@@ -1,0 +1,1 @@
+To download the initial aligners, run the following command to download all three initial aligners. 
