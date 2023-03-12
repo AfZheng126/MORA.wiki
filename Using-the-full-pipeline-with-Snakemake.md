@@ -1,4 +1,4 @@
-If the user only has reads and references and wants to generate a SAM file, we outline the steps to also download and use an initial aligner such as Bowtie2, Pathoscope2, or minimap2. 
+If the user only has reads and references and wants to generate a SAM file, we outline the steps to also download and use an initial aligner such as Bowtie2, Pufferfish, or minimap2. 
 
 # Installing Initial Aligners
 To download the initial aligners, run the following command to download all three initial aligners. 
