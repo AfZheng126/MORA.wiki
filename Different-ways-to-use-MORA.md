@@ -1,1 +1,1 @@
-Welcome to the MORA wiki!
+There are two different ways of running Mora and additional options that give rise to different outputs. In the simplest case, a single SAM/BAM file would be used as input to run Mora as a Rust program.
