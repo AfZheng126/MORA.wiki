@@ -5,7 +5,7 @@ To download the initial aligners, run the following command to download all thre
 ```
 bash install.sh
 ```
-If you do not want to download some of the aligners, open and comment out the respective lines in the install.sh file. 
+If you do not want to download some of the aligners, open and comment out the respective lines in the install.sh file. Instead, edit the BINARIES path in the config file to the path of the aligner. 
 
 # Update Configurations
 
@@ -13,7 +13,7 @@ After installation is finished, update the configuration file (config/config.yam
 # Config File
 | Parameter | Description |
 | ---- | --- |
-| BINARIES | Binary folder directory (default: binaries) - do not edit |
+| BINARIES | Binary folder directory of aligners(default: binaries) - edit if the aligner is located somewhere else|
 | REFERENCES | Directory to reference fasta file |
 | SAMPLES_DIR | Directory to folder containing query fasta files |
 | RESULTS | Directory to write the results |
