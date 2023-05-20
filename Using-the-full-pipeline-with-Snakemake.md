@@ -26,7 +26,7 @@ After installation is finished, update the configuration file (config/config.yam
 | MAX_ABUNDANCE_DIFFERENCE | Maximum difference allowed between the initial abundance estimation and the abundances created from assignments |
 | SEGMENT_SIZE | Size to split references into bins |
 | ABUNDANCE_OUTPUT | Whether to output estimated abundance levels |
-| TAXONOMY | Directory of taxonomic information to write results with taxonomic classes (NA to not include taxonomic information in the results) |
+| TAXONOMY | Directory of taxonomic information to write results with taxonomic classes (False to not include taxonomic information in the results) |
 | MEM_MB | Amount of memory to be allocated to snakemake |
 | TPS | Number of threads to be used per sample |
 
