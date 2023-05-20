@@ -5,7 +5,7 @@ To download the initial aligners, run the following command to download all thre
 ```
 bash install.sh
 ```
-If you do not want to download some of the aligners, open and comment out the respective lines in the install.sh file. Instead, edit the BINARIES path in the config file to the path of the aligner. 
+This script basically downloads each aligner one by one. If an error occurs, please consult the installation page of the aligner. If you do not want to download some of the aligners, open and comment out the respective lines in the install.sh file. If you already have the aligner installed elsewhere, edit the BINARIES path in the config file to the path of the aligner. 
 
 # Update Configurations
 
